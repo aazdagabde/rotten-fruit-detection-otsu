@@ -1,0 +1,16 @@
+numpy
+opencv-python
+scikit-image
+scikit-learn
+scipy
+pandas
+matplotlib
+seaborn
+joblib
+jupyter
+datasets
+pillow
+black
+ruff
+# Optional demo: streamlit
+# Optional CNN baseline only: tensorflow

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset and generated artifacts
+/data/raw/*
+!/data/raw/.gitkeep
+/data/external/*
+!/data/external/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/results/models/*
+!/results/models/.gitkeep
+
+# IDE and editor temporary files
+.idea/
+.vs/
+.vscode/*.log
+.vscode/*.tmp
+.vscode/*.bak
+*.swp
+*.swo
+*.tmp
+*.temp
+*.bak
+*.orig
+~$*
+
+# Windows and macOS
+Thumbs.db
+Desktop.ini
+.DS_Store
